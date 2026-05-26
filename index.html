@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>إلى أبو فيروز ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Cairo',sans-serif;
+
+    overflow:hidden;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    background:url("eidphoto.jpg") center center/cover no-repeat;
+}
+
+body::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.55);
+
+    top:0;
+    left:0;
+
+    z-index:0;
+}
+
+.container{
+
+    position:relative;
+
+    z-index:2;
+
+    width:90%;
+}
+
+h1{
+
+    font-size:4rem;
+
+    margin-bottom:25px;
+
+    text-shadow:0 0 20px rgba(0,0,0,.6);
+
+    animation:pulse 2s infinite;
+}
+
+p{
+
+    font-size:1.6rem;
+
+    line-height:2.2;
+
+    text-shadow:0 0 10px rgba(0,0,0,.5);
+}
+
+.btn{
+
+    margin-top:35px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:20px;
+
+    background:white;
+
+    color:#9b59b6;
+
+    font-size:1.3rem;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.btn:hover{
+
+    transform:scale(1.1);
+}
+
+.hidden{
+
+    display:none;
+}
+
+.letter{
+
+    margin:auto;
+
+    margin-top:30px;
+
+    background:rgba(255,255,255,.96);
+
+    color:#9b59b6;
+
+    padding:35px;
+
+    border-radius:30px;
+
+    max-width:900px;
+
+    line-height:2.6;
+
+    font-size:1.35rem;
+
+    box-shadow:0 0 35px rgba(0,0,0,.4);
+
+    animation:fadeIn 2s;
+}
+
+.hearts{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:1;
+}
+
+.heart{
+
+    position:absolute;
+
+    animation:float 10s linear infinite;
+
+    opacity:.9;
+}
+
+.final{
+
+    font-size:4rem;
+
+    margin-top:35px;
+
+    animation:pulse 1s infinite;
+
+    text-shadow:0 0 20px rgba(255,255,255,.5);
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(100vh) rotate(0deg);
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+    }
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="container">
+
+    <!-- البداية -->
+
+    <div id="startScreen">
+
+        <h1>
+            عيد سعيد يا أبو فيروز ❤️
+        </h1>
+
+        <p>
+            عندي رسالة صغيرة لأجدع دكتور 😎✨
+        </p>
+
+        <button class="btn"
+        onclick="showLetter()">
+
+            افتح الرسالة 💌
+
+        </button>
+
+    </div>
+
+    <!-- الرسالة -->
+
+    <div class="hidden"
+    id="letterScreen">
+
+        <div class="letter"
+        id="letterBox"></div>
+
+        <h1 class="final hidden"
+        id="finalText">
+
+            بحبك يا أبو فيروز ❤️
+
+        </h1>
+
+    </div>
+
+</div>
+
+<script>
+
+//////////////////////////////////////////////////
+// قلوب طايرة
+//////////////////////////////////////////////////
+
+for(let i=0;i<60;i++){
+
+    let heart=document.createElement('div');
+
+    heart.classList.add('heart');
+
+    heart.innerHTML='❤️';
+
+    heart.style.left=
+    Math.random()*100+'%';
+
+    heart.style.fontSize=
+    (Math.random()*40+20)+'px';
+
+    heart.style.animationDuration=
+    (Math.random()*10+5)+'s';
+
+    document.getElementById('hearts')
+    .appendChild(heart);
+}
+
+//////////////////////////////////////////////////
+// الرسالة
+//////////////////////////////////////////////////
+
+const message=`
+
+كل سنة وانت طيب يا أبو فيروز ❤️
+
+وكل عيد وانت ناجح ومكسر الدنيا يا دكتور 😎✨
+
+وربنا يخليك لمراتك وأهلك ❤️
+
+ويحفظلك فيروز القمر الصغيرة 🥺🩷
+
+ويباركلك في بيتك،
+ورزقك،
+وصحتك،
+ودايمًا أشوفك مبسوط ومرتاح ❤️
+
+وعايزك تعرف إنك من الناس اللي وجودهم فرق في حياتي بجد ❤️
+
+وأتمنى دايمًا أشوفك ناجح،
+وفرحان،
+ومحقق كل اللي نفسك فيه يا صاحبي ✨
+
+وربنا يديم المحبة بينا،
+ونفضل دايمًا أصحاب وإخوات ❤️
+
+بحبك يا أبو فيروز ❤️
+
+`;
+
+//////////////////////////////////////////////////
+// اظهار الرسالة
+//////////////////////////////////////////////////
+
+function showLetter(){
+
+    document.getElementById('startScreen')
+    .classList.add('hidden');
+
+    document.getElementById('letterScreen')
+    .classList.remove('hidden');
+
+    const box=
+    document.getElementById('letterBox');
+
+    let i=0;
+
+    const typing=setInterval(()=>{
+
+        box.innerHTML+=message.charAt(i);
+
+        i++;
+
+        if(i>=message.length){
+
+            clearInterval(typing);
+
+            document
+            .getElementById('finalText')
+            .classList.remove('hidden');
+        }
+
+    },40);
+}
+
+</script>
+
+</body>
+
+</html>
